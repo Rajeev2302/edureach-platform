@@ -1,0 +1,7 @@
+c/node_modules/
+server/node_modules/
+
+c/dist/
+server/dist/
+
+**/.env
